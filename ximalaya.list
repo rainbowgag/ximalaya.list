@@ -1,0 +1,19 @@
+# NAME: Ximalaya
+# UPDATED: 2025-10-28 12:10:00
+# DOMAIN: 8
+# DOMAIN-SUFFIX: 3
+# IP-ASN: 0
+# TOTAL: 11
+
+DOMAIN,m.ximalaya.com
+DOMAIN,www.ximalaya.com
+DOMAIN,imagev2.xmcdn.com
+DOMAIN,xmc.ximalaya.com
+DOMAIN,pc.ximalaya.com
+DOMAIN,thirdwx.qlogo.cn
+DOMAIN,mobwsa.ximalaya.com
+DOMAIN,mermaid.ximalaya.com
+
+DOMAIN-SUFFIX,ximalaya.com
+DOMAIN-SUFFIX,xmcdn.com
+DOMAIN-SUFFIX,qlogo.cn
