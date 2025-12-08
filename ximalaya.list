@@ -13,7 +13,13 @@ DOMAIN,pc.ximalaya.com
 DOMAIN,thirdwx.qlogo.cn
 DOMAIN,mobwsa.ximalaya.com
 DOMAIN,mermaid.ximalaya.com
-
-DOMAIN-SUFFIX,ximalaya.com
+DOMAIN,mermaid.ximalaya.com
+DOMAIN-SUFFIX,shuzilm.cn
 DOMAIN-SUFFIX,xmcdn.com
 DOMAIN-SUFFIX,qlogo.cn
+DOMAIN-SUFFIX,cnmstl.net
+DOMAIN-SUFFIX,qhimg.com
+DOMAIN-SUFFIX,hdslb.com
+DOMAIN-SUFFIX,geetest.com
+DOMAIN-SUFFIX,101.91.134.240
+DOMAIN-SUFFIX,101.91.134.57
